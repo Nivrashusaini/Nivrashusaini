@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Nivrashu Saini
+#  Hi, I'm Nivrashu Saini
 
 ### 🛡️ SOC Analyst Aspirant | Cybersecurity Enthusiast | Linux & Networking
 
