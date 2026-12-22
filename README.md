@@ -70,7 +70,7 @@ A Linux privilege escalation security scanner with a GUI dashboard.
 ---
 
 ## 🤝 Connect With Me
-
+- 📧 **Email:** [nivrashu@gmail.com](mailto:nivrashu@gmail.com)
 - 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
 - 🌐 Portfolio: [Visit My Portfolio](https://nivrashu.netlify.app/)
 - 🐙 GitHub: [Nivrashusaini](https://github.com/Nivrashusaini)
