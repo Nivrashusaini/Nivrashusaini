@@ -75,6 +75,26 @@ A Linux privilege escalation security scanner with a GUI dashboard.
 - 🌐 Portfolio: [Visit My Portfolio](https://nivrashu.netlify.app/)
 - 🐙 GitHub: [Nivrashusaini](https://github.com/Nivrashusaini)
 
+- 
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nivrashusaini&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nivrashusaini&layout=compact&theme=tokyonight)
+
+## 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=Nivrashusaini&color=blueviolet&style=for-the-badge)
+
+## 🐍 Contribution Snake
+
+![Snake Animation](https://raw.githubusercontent.com/Nivrashusaini/Nivrashusaini/output/github-snake-dark.svg)
+
+
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
