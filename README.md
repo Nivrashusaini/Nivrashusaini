@@ -16,15 +16,36 @@ Passionate about Cybersecurity, Ethical Hacking, Linux, and Network Security. I 
 
 ---
 
-## 🧰 Tech Stack & Tools
+#### 🧰 Tech Stack & Tools
 
-| Category | Technologies |
-|---|---|
-| 💻 Programming | Python |
-| 🐧 Operating Systems | Linux, macOS |
-| 🌐 Networking | TCP/IP, DNS, HTTP |
-| 🔐 Cybersecurity | Security Fundamentals |
-| 🛠️ Tools | Git, GitHub |
+### 💻 Programming Language
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 🐧 Operating Systems
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+
+### 🌐 Networking
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)
+![DNS](https://img.shields.io/badge/DNS-4285F4?style=for-the-badge)
+
+### 🔐 Web & Network Penetration Testing
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
+
+### ☁️ Cloud & Infrastructure
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
+### 🛡️ SOC & SIEM
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-4B5EAA?style=for-the-badge)
+
+### 🔧 Development Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
